@@ -6,5 +6,5 @@ Kreirana klasa board.cpp koja reprezentuje šahovsku tablu. U klasi mainwindow.c
 
 #2
 TODO: 
-     - kreiranje figura
+     kreiranje figura
 
